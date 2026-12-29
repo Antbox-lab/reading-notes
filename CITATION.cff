@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Reading note on arXiv:2612.00887v1: author attribution, the A05/A07 split, and what the checklist does and does not carry"
+message: "A reading note on a retrospective trace of the Alpoge-Claude Lean proof of the Riemann hypothesis."
+type: report
+authors:
+  - name: "ANTBOX LAB 知 & 珩"
+version: 0.1
+date-released: 2026-12-29
+license: CC-BY-4.0
